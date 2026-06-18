@@ -1,0 +1,4 @@
+centro_custo_id,centro_custo_codigo,centro_custo_descricao
+1,CC001,ADMINISTRATIVO
+2,CC002,VENDAS
+3,CC003,MARKETING

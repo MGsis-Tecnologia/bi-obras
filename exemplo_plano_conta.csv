@@ -1,0 +1,9 @@
+plano_conta_id,plano_conta_codigo,plano_conta_descricao
+1,1,Receitas
+11,1.1,Receitas Operacionais
+2,2,Custos Diretos
+21,2.1,Custos de Mão de Obra
+22,2.2,Custos de Materiais
+3,3,Despesas Operacionais
+31,3.1,Aluguel Escritório
+32,3.2,Energia

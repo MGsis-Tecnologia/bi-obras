@@ -1,0 +1,11 @@
+caixa_data_emissao,centro_custo_id,centro_custo_descricao,plano_conta_id,plano_conta_codigo,plano_conta_descricao,caixa_id,caixa_descricao,caixa_valor_documento,moeda_id,moeda_sigla
+01/01/2024,CC-001,Obra Prédio Residencial,11,1.1,Receitas Operacionais,CX-01,Conta Corrente BB,50000.00,1,R$
+05/01/2024,CC-001,Obra Prédio Residencial,21,2.1,Custos de Mão de Obra,CX-01,Conta Corrente BB,-15000.00,1,R$
+08/01/2024,CC-001,Obra Prédio Residencial,22,2.2,Custos de Materiais,CX-01,Conta Corrente BB,-8500.00,1,R$
+10/01/2024,CC-001,Obra Prédio Residencial,31,3.1,Aluguel Escritório,CX-01,Conta Corrente BB,-2000.00,1,R$
+12/01/2024,CC-001,Obra Prédio Residencial,32,3.2,Energia,CX-01,Conta Corrente BB,-1200.00,1,R$
+20/01/2024,CC-001,Obra Prédio Residencial,11,1.1,Receitas Operacionais,CX-01,Conta Corrente BB,30000.00,1,R$
+02/02/2024,CC-002,Obra Prédio Comercial,11,1.1,Receitas Operacionais,CX-02,Conta Poupança BB,45000.00,1,R$
+05/02/2024,CC-002,Obra Prédio Comercial,21,2.1,Custos de Mão de Obra,CX-02,Conta Poupança BB,-12000.00,1,R$
+08/02/2024,CC-002,Obra Prédio Comercial,22,2.2,Custos de Materiais,CX-02,Conta Poupança BB,-7000.00,1,R$
+10/02/2024,CC-002,Obra Prédio Comercial,31,3.1,Aluguel Escritório,CX-02,Conta Poupança BB,-2000.00,1,R$

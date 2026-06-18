@@ -1,0 +1,81 @@
+╔════════════════════════════════════════════════════════════════╗
+║                 BI OBRAS - COMECE AQUI!                        ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎯 PASSO 1: Instale Python (se não tiver)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Acesse: https://www.python.org/downloads/
+2. Baixe a versão 3.11+
+3. MARQUE ✓ "Add Python to PATH" durante instalação
+4. Instale
+
+
+🚀 PASSO 2: Inicie os Servidores
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ABRA 2 TERMINAIS / ABAS:
+
+Terminal 1 (Backend):
+  Duplo-clique em: START_BACKEND.bat
+  (ou: cd d:\bi-obras && START_BACKEND.bat)
+
+Terminal 2 (Frontend):
+  Duplo-clique em: START_FRONTEND.bat
+  (ou: cd d:\bi-obras && START_FRONTEND.bat)
+
+⏳ Aguarde:
+  - Backend: "Uvicorn running on http://0.0.0.0:8000"
+  - Frontend: "compiled successfully"
+
+
+📊 PASSO 3: Abra no Navegador
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ http://localhost:3000
+✓ Clique em "Importar"
+✓ Siga as instruções
+
+
+📁 PASSO 4: Importe Dados de Teste
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Abra: EXEMPLOS_DADOS.md
+
+Encontrará 3 arquivos prontos:
+  1. centro_custo.csv
+  2. plano_conta.csv
+  3. caixa.csv
+
+Copie os dados → Crie arquivos .csv → Importe!
+
+
+🎉 PRONTO!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Veja seus dashboards em: http://localhost:3000
+
+Recursos:
+  - Dashboard: Visão geral
+  - Obra: Detalhes de cada obra
+  - DRE: Análise de resultados
+  - Comparativo: Compare obras
+
+
+❓ DÚVIDAS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Leia:
+  - INICIAR.md ......... Como iniciar
+  - QUICKSTART.md ...... Início rápido (5 min)
+  - README.md .......... Documentação completa
+  - EXEMPLOS_DADOS.md .. Dados de teste
+
+
+⚡ ATALHOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+http://localhost:3000 ........... Frontend
+http://localhost:8000 ........... Backend
+http://localhost:8000/docs ...... API Documentation
+
+
+✅ TUDO FUNCIONA? ÓTIMO! 🎊
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bom trabalho! 🚀
+
